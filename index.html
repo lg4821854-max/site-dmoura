@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DMoura Galinhadas</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+
+  <div class="overlay"></div>
+
+  <div class="hero">
+    <h1>DMoura Galinhadas</h1>
+
+    <p>
+      Galinhada Goiana • Marmitaria • Delivery
+    </p>
+  </div>
+
+</header>
+
+<section class="menu">
+
+  <h2>🍛 Galinhadas Tradicionais</h2>
+
+  <div class="card">
+    <div>
+      <h3>Tradicional Pequena</h3>
+      <p>R$ 15,00</p>
+    </div>
+
+    <button onclick="adicionarPedido('Tradicional Pequena',15)">
+      +
+    </button>
+  </div>
+
+  <div class="card">
+    <div>
+      <h3>Tradicional Média</h3>
+      <p>R$ 18,00</p>
+    </div>
+
+    <button onclick="adicionarPedido('Tradicional Média',18)">
+      +
+    </button>
+  </div>
+
+  <div class="card">
+    <div>
+      <h3>Tradicional Grande</h3>
+      <p>R$ 23,00</p>
+    </div>
+
+    <button onclick="adicionarPedido('Tradicional Grande',23)">
+      +
+    </button>
+  </div>
+
+  <h2>🌶️ Apimentadas</h2>
+
+  <div class="card">
+    <div>
+      <h3>Apimentada Pequena</h3>
+      <p>R$ 16,00</p>
+    </div>
+
+    <button onclick="adicionarPedido('Apimentada Pequena',16)">
+      +
+    </button>
+  </div>
+
+  <div class="card">
+    <div>
+      <h3>Apimentada Média</h3>
+      <p>R$ 19,00</p>
+    </div>
+
+    <button onclick="adicionarPedido('Apimentada Média',19)">
+      +
+    </button>
+  </div>
+
+  <div class="card">
+    <div>
+      <h3>Apimentada Grande</h3>
+      <p>R$ 24,00</p>
+    </div>
+
+    <button onclick="adicionarPedido('Apimentada Grande',24)">
+      +
+    </button>
+  </div>
+
+  <h2>🥤 Bebidas</h2>
+
+  <div class="card">
+    <div>
+      <h3>Coca-Cola 2L</h3>
+      <p>R$ 15,00</p>
+    </div>
+
+    <button onclick="adicionarPedido('Coca-Cola 2L',15)">
+      +
+    </button>
+  </div>
+
+  <div class="card">
+    <div>
+      <h3>Guaraná Mineiro 2L</h3>
+      <p>R$ 13,00</p>
+    </div>
+
+    <button onclick="adicionarPedido('Guaraná Mineiro 2L',13)">
+      +
+    </button>
+  </div>
+
+</section>
+
+<section class="carrinho">
+
+  <h2>🛒 Seu Pedido</h2>
+
+  <ul id="lista"></ul>
+
+  <h3 id="total">
+    Total + Frete: R$ 10.00
+  </h3>
+
+  <button class="finalizar-btn"
+          onclick="abrirFormulario()">
+
+    Finalizar Pedido
+
+  </button>
+
+</section>
+
+<div class="modal" id="modal">
+
+  <div class="modal-conteudo">
+
+    <h2>Finalizar Pedido</h2>
+
+    <input type="text"
+           id="nome"
+           placeholder="Seu nome">
+
+    <input type="text"
+           id="telefone"
+           placeholder="Seu telefone">
+
+    <input type="text"
+           id="endereco"
+           placeholder="Seu endereço">
+
+    <label class="check-retirada">
+
+      <input type="checkbox" id="retirada">
+
+      Retirada no local
+
+    </label>
+
+    <select id="pagamento">
+
+      <option value="">
+        Forma de pagamento
+      </option>
+
+      <option>
+        Pix
+      </option>
+
+      <option>
+        Dinheiro
+      </option>
+
+      <option>
+        Cartão
+      </option>
+
+    </select>
+
+    <textarea id="observacao"
+              placeholder="Observações"></textarea>
+
+    <button class="enviar"
+            onclick="enviarPedido()">
+
+      Enviar Pedido
+
+    </button>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
